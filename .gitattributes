@@ -1,0 +1,2 @@
+*.html linguist-documentation linguist-detectable=false
+reports/** linguist-documentation
