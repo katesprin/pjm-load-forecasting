@@ -9,7 +9,7 @@
 
 [PJM Interconnection](https://www.pjm.com/) operates the power grid for 13 US states and Washington, DC. Every day, its operators must schedule generation for each hour of tomorrow: too little means costly emergency power, too much means wasted money. This project builds that day-ahead forecast for the PJM East region from 16 years of hourly load data.
 
-📓 **[Notebook](notebooks/pjm_load_forecasting.ipynb)** · 🌐 **[Notebook with all outputs (HTML)](reports/pjm_load_forecasting.html)** · 🧪 **[Tests](tests/test_features.py)**
+ **[Notebook](notebooks/pjm_load_forecasting.ipynb)** ·  **[Notebook with all outputs (HTML)](reports/pjm_load_forecasting.html)** ·  **[Tests](tests/test_features.py)**
 
 ---
 
